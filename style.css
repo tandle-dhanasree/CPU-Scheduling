@@ -1,0 +1,71 @@
+body{
+    background:#e0e7d5;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+.gantt{
+    display:flex;
+    margin-top:20px;
+    overflow-x:auto;
+}
+
+.block{
+    min-width:90px;
+    height:70px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:rgb(187, 229, 253);
+    font-weight:bold;
+    border:1px solid rgb(143, 183, 218);
+}
+
+.timeline{
+    display:flex;
+}
+
+.timeline span{
+    min-width:90px;
+    font-weight:bold;
+}
+
+.legend{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:20px;
+}
+
+.legend-item{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.color-box{
+    width:20px;
+    height:20px;
+    border-radius:4px;
+}
+
+.average-box{
+    font-size:18px;
+    font-weight:bold;
+    color:#1b2152;
+}
+
+table{
+    margin-top:15px;
+}
+
+th{
+    text-align:center;
+}
+
+td{
+    text-align:center;
+}
